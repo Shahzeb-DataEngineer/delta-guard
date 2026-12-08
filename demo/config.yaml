@@ -1,0 +1,8 @@
+source:
+  path: demo/data/source.csv
+target:
+  path: demo/data/target.csv
+keys: [order_id]
+watermark_column: updated_at
+required_columns: [customer_id, total]
+sample_size: 100
